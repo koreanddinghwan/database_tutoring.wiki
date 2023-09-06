@@ -4,7 +4,8 @@
 ### mysql
 
 
-<img width="525" alt="스크린샷 2023-09-06 15 34 25" src="https://github.com/koreanddinghwan/database_tutoring/assets/76278794/fc4e6c17-0ea2-44a1-a2c9-4beaa754f922">
+<img width="525" alt="스크린샷 2023-09-06 15 34 25" src="https://github.com/koreanddinghwan/database_tutoring/assets/76278794/fc4e6c17-0ea2-44a1-a2c9-4beaa754f922">  
+
 [mysql docs](https://dev.mysql.com/doc/refman/8.0/en/pluggable-storage-overview.html)
 
 기본적으로 설치되는 mysql프로그램은 크게 2가지로 나눌 수 있다.  
