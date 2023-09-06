@@ -1,8 +1,31 @@
+## 22-2학기 프로젝트 예시
+
+- [22-2학기 프로젝트 예시](https://github.com/PreswotLab/preswotlab)
+
+<br>
+
+## 실습 준비하기
+
+### docker 설치하기
+
+- 사용하는 운영체제에 따라 다르게 발생하는 여러가지 이슈를 사전에 차단하고자 `docker`를 사용하고자합니다.
+
+- [window에 docker desktop 설치](https://www.lainyzine.com/ko/article/a-complete-guide-to-how-to-install-docker-desktop-on-windows-10/)
+- [mac에 docker desktop 설치](https://docs.docker.com/desktop/install/mac-install/)
+
+<br>
+
+### docker-compose를 사용하기
+
+- docker container를 여러개 만들기 위해 사용하는 툴
+- 주어진 docker-compose를 `docker-compose up -d`커맨드를 사용해 올립니다.
+
+
+<br><br>
+
 ## 구조
 
-
 ### mysql
-
 
 <img width="525" alt="스크린샷 2023-09-06 15 34 25" src="https://github.com/koreanddinghwan/database_tutoring/assets/76278794/fc4e6c17-0ea2-44a1-a2c9-4beaa754f922">  
 
@@ -13,7 +36,6 @@
 - 그리고 이 데이터베이스 서버에 접근하는 인터페이스 다양한 종류의 인터페이스들.
 
 이외에도 다양한 프로그램이 있지만, 저도 잘 모르기에 크게 2가지가 있다고 생각하면될듯 싶습니다.
-
 
 <br>
 
